@@ -7,7 +7,7 @@ Recetario Digital es una aplicación de escritorio desarrollada en Java que tien
 
 El sistema permitirá a los usuarios administrar sus recetas de una manera sencilla, almacenando información como el nombre de la receta, ingredientes, procedimiento, tiempo de preparación, número de porciones y categoría.
 
-🎯 Objetivo
+ Objetivo
 
 Desarrollar una aplicación de escritorio que permita administrar recetas de cocina mediante una interfaz gráfica, utilizando los conocimientos adquiridos durante el semestre en Programación III.
 
